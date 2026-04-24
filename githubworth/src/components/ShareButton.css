@@ -1,0 +1,27 @@
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--bg-border);
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  transition: all var(--transition);
+  align-self: center;
+}
+
+.share-btn:hover {
+  color: var(--text);
+  border-color: rgba(255,255,255,0.2);
+  background: var(--bg-elevated);
+}
+
+.share-btn--copied {
+  color: var(--green);
+  border-color: var(--green);
+  background: var(--green-dim);
+}

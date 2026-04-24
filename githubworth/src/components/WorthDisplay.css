@@ -1,0 +1,81 @@
+.worth {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--bg-border);
+  border-radius: var(--radius);
+  padding: 40px 32px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.worth__glow {
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, var(--tier-color, var(--green)) 0%, transparent 70%);
+  opacity: 0.12;
+  pointer-events: none;
+  animation: glowPulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowPulse {
+  from { opacity: 0.08; transform: translateX(-50%) scale(0.95); }
+  to   { opacity: 0.18; transform: translateX(-50%) scale(1.05); }
+}
+
+.worth__label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.worth__amount {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 20px;
+  line-height: 1;
+}
+
+.worth__currency {
+  font-family: var(--font-sans);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--green);
+  margin-top: 8px;
+  text-shadow: 0 0 30px var(--green-glow);
+}
+
+.worth__number {
+  font-family: var(--font-sans);
+  font-size: clamp(3.5rem, 10vw, 5.5rem);
+  font-weight: 800;
+  letter-spacing: -3px;
+  color: var(--text);
+  text-shadow: 0 0 60px rgba(57,211,83,0.15);
+}
+
+.worth__tier {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 99px;
+  padding: 6px 16px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--tier-color, var(--green));
+  letter-spacing: 0.5px;
+}
+
+.worth__tier-emoji { font-size: 16px; }
